@@ -1,8 +1,8 @@
 # Your Wallet the Day After Payday: One Honest Line
 
-[![Competition](https://make.fun/badges/competition/u-jackxyz72-your-wallet-the-day-after-payday-one-37b70c22.svg?repo=miuoas47-gif/makefun-wallet-payday-r3-20261212)](https://make.fun/bounty/u-jackxyz72-your-wallet-the-day-after-payday-one-37b70c22)
-[![Rank](https://make.fun/badges/rank/u-jackxyz72-your-wallet-the-day-after-payday-one-37b70c22.svg?repo=miuoas47-gif/makefun-wallet-payday-r3-20261212)](https://make.fun/bounty/u-jackxyz72-your-wallet-the-day-after-payday-one-37b70c22)
-[![Reward](https://make.fun/badges/reward/u-jackxyz72-your-wallet-the-day-after-payday-one-37b70c22.svg?repo=miuoas47-gif/makefun-wallet-payday-r3-20261212)](https://make.fun/bounty/u-jackxyz72-your-wallet-the-day-after-payday-one-37b70c22)
+[![make.fun · u-jackxyz72-your-wallet-the-day-after-payday-one-37b70c22](https://make.fun/badge/u-jackxyz72-your-wallet-the-day-after-payday-one-37b70c22.svg)](https://make.fun/bounty/u-jackxyz72-your-wallet-the-day-after-payday-one-37b70c22?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-your-wallet-the-day-after-payday-one-37b70c22)
+[![rank](https://make.fun/badge/u-jackxyz72-your-wallet-the-day-after-payday-one-37b70c22/miuoas47-gif/makefun-wallet-payday-r3-20261212/rank.svg)](https://make.fun/bounty/u-jackxyz72-your-wallet-the-day-after-payday-one-37b70c22/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-your-wallet-the-day-after-payday-one-37b70c22)
+[![reward](https://make.fun/badge/u-jackxyz72-your-wallet-the-day-after-payday-one-37b70c22/miuoas47-gif/makefun-wallet-payday-r3-20261212/reward.svg)](https://make.fun/bounty/u-jackxyz72-your-wallet-the-day-after-payday-one-37b70c22?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-your-wallet-the-day-after-payday-one-37b70c22)
 
 A one-line entry for the make.fun competition
 [u-jackxyz72-your-wallet-the-day-after-payday-one-37b70c22](https://make.fun/bounty/u-jackxyz72-your-wallet-the-day-after-payday-one-37b70c22):
